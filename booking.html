@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PinkCut Barbershop | Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">P</span>
+            <span>PinkCut<span class="brand-light"> Barbershop</span></span>
+        </a>
+
+        <button class="menu-toggle">☰</button>
+
+        <nav class="nav">
+            <a href="index.html">Beranda</a>
+            <a href="layanan.html">Layanan</a>
+            <a class="active" href="booking.html">Booking</a>
+        </nav>
+    </header>
+
+    <main class="page-main">
+
+        <section class="page-intro">
+            <p class="eyebrow">RESERVASI MUDAH</p>
+            <h1>Booking Jadwal</h1>
+            <p>Isi data berikut untuk memesan layanan PinkCut.</p>
+        </section>
+
+        <div class="booking-layout">
+
+            <section class="form-card">
+
+                <h2>Form Pemesanan</h2>
+                <p class="muted">
+                    Pastikan data yang kamu masukkan sudah benar.
+                </p>
+
+                <form id="bookingForm">
+
+                    <div class="form-row">
+                        <label for="customerName">Nama lengkap</label>
+                        <input id="customerName" name="customerName" type="text" placeholder="Masukkan nama" required
+                            minlength="3">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="phone">Nomor WhatsApp</label>
+                        <input id="phone" name="phone" type="tel" placeholder="Contoh: 081234567890" required
+                            pattern="[0-9]{10,13}">
+                        <small>Masukkan 10–13 digit angka.</small>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="service">Jenis layanan</label>
+
+                        <select id="service" name="service" required>
+                            <option value="">Pilih layanan</option>
+                            <option>Classic Haircut</option>
+                            <option>Fade Haircut</option>
+                            <option>Kids Haircut</option>
+                            <option>Hair Wash</option>
+                            <option>Haircut + Wash</option>
+                            <option>Beard Trim</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="barber">Pilih barber</label>
+
+                        <select id="barber" name="barber" required>
+                            <option value="">Pilih barber</option>
+                            <option>kyro</option>
+                            <option>sean</option>
+                            <option>nael</option>
+                        </select>
+                    </div>
+
+                    <div class="form-two">
+
+                        <div class="form-row">
+                            <label for="date">Tanggal</label>
+                            <input id="date" name="date" type="date" required>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="time">Jam</label>
+
+                            <select id="time" name="time" required>
+                                <option value="">Pilih jam</option>
+                                <option>09:00</option>
+                                <option>10:00</option>
+                                <option>11:00</option>
+                                <option>13:00</option>
+                                <option>14:00</option>
+                                <option>15:00</option>
+                                <option>16:00</option>
+                                <option>17:00</option>
+                                <option>18:00</option>
+                                <option>19:00</option>
+                                <option>20:00</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="form-row">
+                        <label for="notes">Catatan (opsional)</label>
+                        <textarea id="notes" name="notes" rows="3" placeholder="Tulis permintaan khusus..."></textarea>
+                    </div>
+
+                    <button class="btn btn-primary full-width" type="submit">
+                        Konfirmasi Booking
+                    </button>
+
+                    <p class="form-message" id="formMessage" role="status"></p>
+
+                </form>
+            </section>
+
+            <aside class="summary-card">
+
+                <div class="summary-icon">♡</div>
+
+                <p class="eyebrow">PINKCUT BARBERSHOP</p>
+
+                <h2>Riwayat Booking</h2>
+
+                <p class="muted">
+                    Pemesanan yang kamu buat di perangkat ini
+                    akan tersimpan di browser.
+                </p>
+
+                <div id="bookingHistory" class="history-list">
+                    <p class="muted">Belum ada pemesanan.</p>
+                </div>
+
+                <button type="button" class="btn btn-outline full-width" id="clearHistory">
+                    Hapus Riwayat
+                </button>
+
+                <p class="tiny-note">
+                    *Data demo disimpan menggunakan LocalStorage,
+                    bukan dikirim ke server.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <span>© 2026 PinkCut Barbershop</span>
+        <span>Proyek UAS Pemrograman Web 1 · Absen 6</span>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

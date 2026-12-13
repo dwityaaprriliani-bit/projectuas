@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PinkCut Barbershop | Layanan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        <span class="brand-mark">P</span>
+        <span>PinkCut<span class="brand-light"> Barbershop</span></span>
+    </a>
+
+    <button class="menu-toggle">☰</button>
+
+    <nav class="nav">
+        <a href="index.html">Beranda</a>
+        <a class="active" href="layanan.html">Layanan</a>
+        <a href="booking.html">Booking</a>
+    </nav>
+</header>
+
+<main class="page-main">
+
+    <section class="page-intro">
+        <p class="eyebrow">PILIH GAYA FAVORITMU</p>
+        <h1>Layanan & Harga</h1>
+        <p>Temukan layanan yang cocok untuk penampilanmu.</p>
+    </section>
+
+    <div class="service-toolbar">
+        <input
+            id="searchService"
+            type="search"
+            placeholder="Cari layanan..."
+            aria-label="Cari layanan"
+        >
+
+        <select id="categoryFilter">
+            <option value="all">Semua layanan</option>
+            <option value="rambut">Rambut</option>
+            <option value="perawatan">Perawatan</option>
+        </select>
+    </div>
+
+    <section class="service-grid" id="serviceList">
+
+        <article class="service-card"
+            data-category="rambut"
+            data-name="classic haircut">
+
+            <div class="service-symbol">✂</div>
+
+            <div class="service-info">
+                <span class="tag">RAMBUT</span>
+                <h3>Classic Haircut</h3>
+                <p>Potongan klasik rapi sesuai bentuk wajah.</p>
+
+                <div class="service-bottom">
+                    <strong>Rp35.000</strong>
+                    <button class="text-link choose-service"
+                        data-service="Classic Haircut">
+                        Pilih layanan →
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <article class="service-card"
+            data-category="rambut"
+            data-name="fade haircut">
+
+            <div class="service-symbol">〰</div>
+
+            <div class="service-info">
+                <span class="tag">RAMBUT</span>
+                <h3>Fade Haircut</h3>
+                <p>Gradasi potongan modern dan presisi.</p>
+
+                <div class="service-bottom">
+                    <strong>Rp45.000</strong>
+                    <button class="text-link choose-service"
+                        data-service="Fade Haircut">
+                        Pilih layanan →
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <article class="service-card"
+            data-category="rambut"
+            data-name="kids haircut">
+
+            <div class="service-symbol">♧</div>
+
+            <div class="service-info">
+                <span class="tag">RAMBUT</span>
+                <h3>Kids Haircut</h3>
+                <p>Potong rambut anak dengan nyaman.</p>
+
+                <div class="service-bottom">
+                    <strong>Rp30.000</strong>
+                    <button class="text-link choose-service"
+                        data-service="Kids Haircut">
+                        Pilih layanan →
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <article class="service-card"
+            data-category="perawatan"
+            data-name="hair wash">
+
+            <div class="service-symbol">♨</div>
+
+            <div class="service-info">
+                <span class="tag">PERAWATAN</span>
+                <h3>Hair Wash</h3>
+                <p>Keramas dan pijat kepala singkat.</p>
+
+                <div class="service-bottom">
+                    <strong>Rp20.000</strong>
+                    <button class="text-link choose-service"
+                        data-service="Hair Wash">
+                        Pilih layanan →
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <article class="service-card"
+            data-category="perawatan"
+            data-name="haircut wash">
+
+            <div class="service-symbol">✧</div>
+
+            <div class="service-info">
+                <span class="tag">PERAWATAN</span>
+                <h3>Haircut + Wash</h3>
+                <p>Paket potong rambut dan keramas.</p>
+
+                <div class="service-bottom">
+                    <strong>Rp55.000</strong>
+                    <button class="text-link choose-service"
+                        data-service="Haircut + Wash">
+                        Pilih layanan →
+                    </button>
+                </div>
+            </div>
+        </article>
+
+        <article class="service-card"
+            data-category="perawatan"
+            data-name="beard trim">
+
+            <div class="service-symbol">◈</div>
+
+            <div class="service-info">
+                <span class="tag">PERAWATAN</span>
+                <h3>Beard Trim</h3>
+                <p>Rapikan kumis dan jenggot.</p>
+
+                <div class="service-bottom">
+                    <strong>Rp25.000</strong>
+                    <button class="text-link choose-service"
+                        data-service="Beard Trim">
+                        Pilih layanan →
+                    </button>
+                </div>
+            </div>
+        </article>
+
+    </section>
+
+    <p class="empty-state" id="emptyState" hidden>
+        Layanan tidak ditemukan.
+    </p>
+
+    <div class="center">
+        <a class="btn btn-primary" href="booking.html">
+            Lanjut ke Booking
+        </a>
+    </div>
+
+</main>
+
+<footer>
+    <span>© 2026 PinkCut Barbershop</span>
+    <span>Proyek UAS Pemrograman Web 1 · Absen 6</span>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
